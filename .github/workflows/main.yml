@@ -1,0 +1,19 @@
+name: Hello World GitHub Actions
+on: 
+  push:
+    branches: [main]
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: greeting1
+        run: echo 'I am job1 demo, i have run successfully.'
+
+  demo2:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: greeting2
+        run: echo 'I am job2, i just ran successfully till here.'
